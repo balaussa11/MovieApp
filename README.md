@@ -129,6 +129,13 @@ with the MongoDB database.
 ### Delete Movie (DELETE /movies/:id)
 ![DELETE Movie]
 <img width="1920" height="1020" alt="Снимок экрана 2026-01-17 153044" src="https://github.com/user-attachments/assets/a6b1bcea-c857-4760-b2c0-f5838867c34a" />
+### Errors
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 154311" src="https://github.com/user-attachments/assets/43092b71-6646-4db3-9814-f43f67cbfc2b" />
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 154557" src="https://github.com/user-attachments/assets/a40db386-408d-4cdb-ae29-5a829020d764" />
+
+### MongoDB
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 154823" src="https://github.com/user-attachments/assets/940b141e-d1c9-4994-ad06-b27d0a8989bb" />
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 154843" src="https://github.com/user-attachments/assets/7ff7a31c-48db-4b64-8525-8f34a6c9156e" />
 
 
 ## 🎓 Conclusion
