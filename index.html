@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movies App</title>
+</head>
+<body>
+
+  <h1>Movies</h1>
+
+  <!-- Add Movie Form -->
+  <h2>Add Movie</h2>
+  <form id="movieForm">
+    <input type="text" id="name" placeholder="Movie name" required /><br><br>
+    <input type="text" id="genre" placeholder="Genre" required /><br><br>
+    <input type="number" id="year" placeholder="Year" required /><br><br>
+    <input type="text" id="director" placeholder="Director" required /><br><br>
+    <textarea id="description" placeholder="Description" required></textarea><br><br>
+    <button type="submit">Add Movie</button>
+  </form>
+
+  <hr>
+
+  <!-- Movies List -->
+  <h2>Movies List</h2>
+  <ul id="moviesList"></ul>
+
+  <script>
+    const apiUrl = "/movies";
+
+    // Load movies
+    async function loadMovies() {
+      const res = await fetch(apiUrl);
+      const movies = await res.json();
+
+      const list = document.getElementById("moviesList");
+      list.innerHTML = "";
+
+      movies.forEach(movie => {
+        const li = document.createElement("li");
+        li.textContent = `${movie.name} (${movie.year}) - ${movie.genre}`;
+        list.appendChild(li);
+      });
+    }
+
+    // Add movie
+    document.getElementById("movieForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const movie = {
+        name: document.getElementById("name").value,
+        genre: document.getElementById("genre").value,
+        year: Number(document.getElementById("year").value),
+        director: document.getElementById("director").value,
+        description: document.getElementById("description").value
+      };
+
+      await fetch(apiUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(movie)
+      });
+
+      e.target.reset();
+      loadMovies();
+    });
+
+    loadMovies();
+  </script>
+
+</body>
+</html>
