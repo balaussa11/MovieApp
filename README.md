@@ -102,6 +102,35 @@ with the MongoDB database.
 
 ---
 
+---
+
+## 📸 Postman Testing Screenshots
+
+### Create Movie (POST /movies)
+![POST Movie]
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 152325" src="https://github.com/user-attachments/assets/62f0558d-4d56-4c2e-a309-ab8da59958f3" />
+
+
+### Get All Movies (GET /movies)
+![GET Movies]
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 152646" src="https://github.com/user-attachments/assets/b7ce73da-080a-4a46-a48a-d4a6be0851c8" />
+
+
+### Get Movie by ID (GET /movies/:id)
+![GET Movie by ID]
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 152857" src="https://github.com/user-attachments/assets/2616753f-5565-4c71-81c3-70d870f9f857" />
+
+
+### Update Movie (PUT /movies/:id)
+![PUT Movie]
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 153010" src="https://github.com/user-attachments/assets/a8b5d81e-a054-47ff-9cf4-6e2930c334d4" />
+
+
+### Delete Movie (DELETE /movies/:id)
+![DELETE Movie]
+<img width="1920" height="1020" alt="Снимок экрана 2026-01-17 153044" src="https://github.com/user-attachments/assets/a6b1bcea-c857-4760-b2c0-f5838867c34a" />
+
+
 ## 🎓 Conclusion
 This assignment demonstrates the migration from file-based storage to a MongoDB database,
 the implementation of a RESTful CRUD API, and the creation of a simple front-end interface.
